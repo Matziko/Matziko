@@ -6,7 +6,7 @@
 |_|  |_|\__,_|\__/___| |_|_|\_\___/
 
 matziko@github:~$ whoami
-student @ web@cadémie // learning html, css, js, php
+student @ web@cadémie // currently learning js, php
 ```
 
 ![PHP](https://img.shields.io/badge/PHP-050505?style=flat-square&logo=php&logoColor=white)
